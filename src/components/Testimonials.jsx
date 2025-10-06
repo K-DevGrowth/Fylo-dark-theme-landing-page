@@ -23,7 +23,7 @@ const Testimonials = () => {
     },
   ];
   return (
-    <div className="bg-Navy-900 p-10 relative">
+    <div className="bg-Navy-900 p-10 relative h-100">
       <img className="absolute top-1 left-8" src="bg-quotes.png" alt="" />
       <div className="grid grid-cols-3 items-center gap-8 z-10 relative">
         {testimonials.map(({ name, avatar, role, quote }) => (

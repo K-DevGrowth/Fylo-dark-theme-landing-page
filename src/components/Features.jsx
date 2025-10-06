@@ -1,26 +1,6 @@
+import { features } from "../constants";
+
 const Feature = () => {
-  const features = [
-    {
-      image: "icon-access-anywhere.svg",
-      label: "Access your files, anywhere",
-      des: "The ability to use a smartphone, tablet, or computer to access your account means your files follow you everywhere.",
-    },
-    {
-      image: "icon-security.svg",
-      label: "Security you can trust",
-      des: "2-factor authentication and user-controlled encryption are just a couple of the security features we allow to help secure your files.",
-    },
-    {
-      image: "icon-collaboration.svg",
-      label: "Real-time collaboration",
-      des: "Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.",
-    },
-    {
-      image: "icon-any-file.svg",
-      label: "Store any type of file",
-      des: "Whether you're sharing holidays photos or work documents, Fylo has you covered allowing for all file types to be securely stored and shared.",
-    },
-  ];
   return (
     <div className="relative w-screen h-vh bg-Navy-900 py-10">
       <div className="mx-auto w-full py-10 max-w-5xl grid grid-cols-2 gap-10 text-center">
@@ -43,9 +23,9 @@ const Feature = () => {
           alt=""
         />
         <div>
-          <p className="text-2xl font-bold max-w-60">
+          <h2 className="text-2xl font-bold max-w-60">
             Stay productive, wherever you are
-          </p>
+          </h2>
           <div className="text-White/80 py-2 *:first-of-type:pb-2 max-w-lg">
             <p>
               Never let location be an issue when accessing your files. Fylo has
